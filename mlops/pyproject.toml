@@ -26,6 +26,7 @@ dependencies = [
     "ipykernel>=6.29.5",
     "flaml[automl]>=2.3.4",
     "loguru>=0.8.0",
+    "imblearn>=0.0",
 ]
 
 [project.optional-dependencies]

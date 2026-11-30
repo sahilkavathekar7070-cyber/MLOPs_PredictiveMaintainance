@@ -1,0 +1,148 @@
+2026-11-30 13:07:59 | INFO | src.data_ingestion:data_ingestion:22 | Data Ingestion Started.......
+2026-11-30 13:08:00 | INFO | src.data_ingestion:data_ingestion:24 | Data Ingestion Completed with (50000, 30)
+2026-11-30 13:08:00 | INFO | src.data_ingestion:data_ingestion:25 | Data Columns :Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-11-30 13:08:00 | INFO | src.data_preprocessing:data_preprocessing:24 | Data Preprocessing Started.....
+2026-11-30 13:08:00 | INFO | src.data_preprocessing:data_preprocessing:28 | After droping duplicated values : (50000, 30)
+2026-11-30 13:08:00 | ERROR | src.data_preprocessing:data_preprocessing:74 | Exception Occured........!
+Traceback (most recent call last):
+
+  File "C:\MLOPs_PredictiveMaintainance\mlops\main.py", line 12, in <module>
+    main()
+    └ <function main at 0x000001F12A55A340>
+
+  File "C:\MLOPs_PredictiveMaintainance\mlops\main.py", line 10, in main
+    X_train_resample,X_test_transform,y_train_resample,y_test = data_preprocessing(df)
+                                                                │                  └        record_id            timestamp  mine_id  ...  seal_condition_score  bearing_age_months  failure_within_7_days
+                                                                │                    0       ...
+                                                                └ <function data_preprocessing at 0x000001F12A8DDE40>
+
+> File "C:\MLOPs_PredictiveMaintainance\mlops\src\data_preprocessing.py", line 33, in data_preprocessing
+    X = df.drop(column = ['record_id', 'timestamp', 'mine_id',
+        │  └ <function DataFrame.drop at 0x000001F135682340>
+        └        record_id            timestamp  mine_id  ...  seal_condition_score  bearing_age_months  failure_within_7_days
+          0       ...
+
+TypeError: DataFrame.drop() got an unexpected keyword argument 'column'
+2026-11-30 13:13:29 | INFO | src.data_ingestion:data_ingestion:22 | Data Ingestion Started.......
+2026-11-30 13:13:29 | INFO | src.data_ingestion:data_ingestion:24 | Data Ingestion Completed with (50000, 30)
+2026-11-30 13:13:29 | INFO | src.data_ingestion:data_ingestion:25 | Data Columns :Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-11-30 13:13:29 | INFO | src.data_preprocessing:data_preprocessing:24 | Data Preprocessing Started.....
+2026-11-30 13:13:29 | INFO | src.data_preprocessing:data_preprocessing:28 | After droping duplicated values : (50000, 30)
+2026-11-30 13:13:29 | ERROR | src.data_preprocessing:data_preprocessing:74 | Exception Occured........!
+Traceback (most recent call last):
+
+  File "C:\MLOPs_PredictiveMaintainance\mlops\main.py", line 12, in <module>
+    main()
+    └ <function main at 0x0000024F84ADA340>
+
+  File "C:\MLOPs_PredictiveMaintainance\mlops\main.py", line 10, in main
+    X_train_resample,X_test_transform,y_train_resample,y_test = data_preprocessing(df)
+                                                                │                  └        record_id            timestamp  mine_id  ...  seal_condition_score  bearing_age_months  failure_within_7_days
+                                                                │                    0       ...
+                                                                └ <function data_preprocessing at 0x0000024F84D8DF80>
+
+> File "C:\MLOPs_PredictiveMaintainance\mlops\src\data_preprocessing.py", line 33, in data_preprocessing
+    X = df.drop(column = ['record_id', 'timestamp', 'mine_id',
+        │  └ <function DataFrame.drop at 0x0000024F8FBE2340>
+        └        record_id            timestamp  mine_id  ...  seal_condition_score  bearing_age_months  failure_within_7_days
+          0       ...
+
+TypeError: DataFrame.drop() got an unexpected keyword argument 'column'
+2026-11-30 13:17:18 | INFO | src.data_ingestion:data_ingestion:22 | Data Ingestion Started.......
+2026-11-30 13:17:18 | INFO | src.data_ingestion:data_ingestion:24 | Data Ingestion Completed with (50000, 30)
+2026-11-30 13:17:18 | INFO | src.data_ingestion:data_ingestion:25 | Data Columns :Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-11-30 13:17:18 | INFO | src.data_preprocessing:data_preprocessing:24 | Data Preprocessing Started.....
+2026-11-30 13:17:18 | INFO | src.data_preprocessing:data_preprocessing:28 | After droping duplicated values : (50000, 30)
+2026-11-30 13:17:18 | INFO | src.data_preprocessing:data_preprocessing:37 | Independent Columns[X] : ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] and Target Column [y] : failure_within_7_days
+2026-11-30 13:17:18 | INFO | src.data_preprocessing:data_preprocessing:43 | After split data into train and test : the train data --> (35000, 24) | test data-->        vibration_rms  vibration_peak  vibration_kurtosis  ...  previous_failure_count  seal_condition_score  bearing_age_months
+26247         2.7868          3.6802              3.5656  ...                       0                97.837               35.40
+35067         2.2027          3.4051              3.4738  ...                       0                89.095               59.50
+34590         3.5473          4.5024              4.6431  ...                       1                75.224               26.61
+16668         2.8935          4.0604              4.5925  ...                       0                92.641               52.90
+12196         3.3578          5.5208              5.1334  ...                       0                84.729               38.50
+...              ...             ...                 ...  ...                     ...                   ...                 ...
+14876         3.0739          5.7703              5.7942  ...                       0                88.054               44.36
+42772         3.7458          5.7891              5.5365  ...                       0                77.508               51.76
+37248         3.3095          6.0494              3.6969  ...                       1                81.015                7.72
+6246          2.9395          5.2324              4.5555  ...                       1                91.038               35.78
+11103         3.0637          5.3227              4.6518  ...                       0                86.068               34.86
+
+[15000 rows x 24 columns]
+2026-11-30 13:17:20 | INFO | src.data_preprocessing:data_preprocessing:68 | Before balance target column : (35000,) | After balance target column : (65760,)
+2026-11-30 13:17:20 | INFO | src.data_preprocessing:data_preprocessing:70 | Data Preprocessing Completed Successfully......
+2026-11-30 13:26:59 | INFO | src.data_ingestion:data_ingestion:22 | Data Ingestion Started.......
+2026-11-30 13:27:00 | INFO | src.data_ingestion:data_ingestion:24 | Data Ingestion Completed with (50000, 30)
+2026-11-30 13:27:00 | INFO | src.data_ingestion:data_ingestion:25 | Data Columns :Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-11-30 13:27:00 | INFO | src.data_preprocessing:data_preprocessing:24 | Data Preprocessing Started.....
+2026-11-30 13:27:00 | INFO | src.data_preprocessing:data_preprocessing:28 | After droping duplicated values : (50000, 30)
+2026-11-30 13:27:00 | INFO | src.data_preprocessing:data_preprocessing:37 | Independent Columns[X] : ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] and Target Column [y] : failure_within_7_days
+2026-11-30 13:27:00 | INFO | src.data_preprocessing:data_preprocessing:43 | After split data into train and test : the train data --> (35000, 24) | test data-->        vibration_rms  vibration_peak  vibration_kurtosis  ...  previous_failure_count  seal_condition_score  bearing_age_months
+26247         2.7868          3.6802              3.5656  ...                       0                97.837               35.40
+35067         2.2027          3.4051              3.4738  ...                       0                89.095               59.50
+34590         3.5473          4.5024              4.6431  ...                       1                75.224               26.61
+16668         2.8935          4.0604              4.5925  ...                       0                92.641               52.90
+12196         3.3578          5.5208              5.1334  ...                       0                84.729               38.50
+...              ...             ...                 ...  ...                     ...                   ...                 ...
+14876         3.0739          5.7703              5.7942  ...                       0                88.054               44.36
+42772         3.7458          5.7891              5.5365  ...                       0                77.508               51.76
+37248         3.3095          6.0494              3.6969  ...                       1                81.015                7.72
+6246          2.9395          5.2324              4.5555  ...                       1                91.038               35.78
+11103         3.0637          5.3227              4.6518  ...                       0                86.068               34.86
+
+[15000 rows x 24 columns]
+2026-11-30 13:27:00 | INFO | src.data_preprocessing:data_preprocessing:68 | Before balance target column : (35000,) | After balance target column : (65760,)
+2026-11-30 13:27:00 | INFO | src.data_preprocessing:data_preprocessing:70 | Data Preprocessing Completed Successfully......
+2026-11-30 13:35:03 | INFO | src.data_ingestion:data_ingestion:22 | Data Ingestion Started.......
+2026-11-30 13:35:04 | INFO | src.data_ingestion:data_ingestion:24 | Data Ingestion Completed with (50000, 30)
+2026-11-30 13:35:04 | INFO | src.data_ingestion:data_ingestion:25 | Data Columns :Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-11-30 13:35:04 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-11-30 13:35:04 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-11-30 13:35:04 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-11-30 13:35:05 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-11-30 13:35:06 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-11-30 13:35:06 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
