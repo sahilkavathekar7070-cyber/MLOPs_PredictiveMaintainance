@@ -24,7 +24,7 @@ def data_ingestion() :
         logger.info(f'Data Ingestion Completed with {df.shape}')
         logger.info(f'Data Columns :{df.columns}')
         return df
-
+        
     except FileNotFoundError as e :
         logger.exception(f'File not found....{e}')
         raise

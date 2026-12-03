@@ -1,17 +1,32 @@
 from src.logger import logger
-from sklearn.metrics import classification_report,confusion_matrix,accuracy_score
+from pathlib import Path
+from sklearn.metrics import accuracy_score,precision_score,recall_score,f1_score,classification_report,confusion_matrix
 
-def model_evaluate(X_train_resample,X_test_transform,
-                    y_train_resample,y_test,automl,y_pred) :
-    
-    logger.info(f'Model Evaluation Started.....')
+# Define the base path for project
+path_lib = Path(__file__).parent.parent
 
-    report = classification_report(y_test,y_pred)
-    conf_matrix = confusion_matrix(y_test,y_pred)
+# Define the path for logs and models
+path_logs = path_lib/'logs'
+path_models = path_lib/'models'
 
-    logger.info(f'Classification Report : \n{report}')
-    logger.info(f'Confusion Matrix : \n{conf_matrix}')
+# Ensure directories exist
+path_logs.mkdir(parents=True,exist_ok=True)
+path_models.mkdir(parents=True,exist_ok=True)
 
-    logger.info(f'Model Evaluation Completed.....')
+def model_evaluator(y_test,y_pred) :
+    try :
+        logger.info(f'Model Evaluation Started....')
 
-    return report,conf_matrix
+        accuracy = accuracy_score(y_test,y_pred)  # (actual_value,predicted_value)
+        precision =precision_score(y_test,y_pred)
+        recall = recall_score(y_test,y_pred)
+        f1 = f1_score(y_test,y_pred)
+        report = classification_report(y_test,y_pred)
+        metrix = confusion_matrix(y_test,y_pred)
+
+        logger.info(f'Model Evaluation Completed....')
+        return accuracy,precision,recall,f1,report,metrix
+        
+
+    except Exception as e :
+        logger.exception(f'An error occured during Model Evaluation : {e}')

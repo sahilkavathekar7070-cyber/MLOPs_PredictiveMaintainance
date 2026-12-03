@@ -27,6 +27,9 @@ dependencies = [
     "flaml[automl]>=2.3.4",
     "loguru>=0.8.0",
     "imblearn>=0.0",
+    "streamlit>=1.40.1",
+    "gradio>=4.44.1",
+    "pydentic>=0.0.1.dev3",
 ]
 
 [project.optional-dependencies]

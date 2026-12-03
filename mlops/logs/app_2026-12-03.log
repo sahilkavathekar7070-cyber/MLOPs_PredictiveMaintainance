@@ -1,0 +1,249 @@
+2026-12-03 12:16:40 | INFO | src.data_ingestion:data_ingestion:22 | Data Ingestion Started.......
+2026-12-03 12:16:41 | INFO | src.data_ingestion:data_ingestion:24 | Data Ingestion Completed with (50000, 30)
+2026-12-03 12:16:41 | INFO | src.data_ingestion:data_ingestion:25 | Data Columns :Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-03 12:16:41 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-03 12:16:41 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-03 12:16:41 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-03 12:16:41 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-03 12:16:43 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-03 12:16:43 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-03 12:16:43 | INFO | __main__:main:17 | Model Building Started...
+2026-12-03 12:17:53 | INFO | __main__:main:19 | Model Building Completed...
+2026-12-03 12:21:19 | INFO | src.data_ingestion:data_ingestion:22 | Data Ingestion Started.......
+2026-12-03 12:21:20 | INFO | src.data_ingestion:data_ingestion:24 | Data Ingestion Completed with (50000, 30)
+2026-12-03 12:21:20 | INFO | src.data_ingestion:data_ingestion:25 | Data Columns :Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-03 12:21:20 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-03 12:21:20 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-03 12:21:20 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-03 12:21:20 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-03 12:21:21 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-03 12:21:21 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-03 12:21:21 | INFO | __main__:main:18 | Model Building Started...
+2026-12-03 12:22:27 | INFO | __main__:main:20 | Model Building Completed...
+2026-12-03 12:51:03 | INFO | src.data_ingestion:data_ingestion:22 | Data Ingestion Started.......
+2026-12-03 12:51:04 | INFO | src.data_ingestion:data_ingestion:24 | Data Ingestion Completed with (50000, 30)
+2026-12-03 12:51:04 | INFO | src.data_ingestion:data_ingestion:25 | Data Columns :Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-03 12:51:04 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-03 12:51:04 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-03 12:51:04 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-03 12:51:05 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-03 12:51:05 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-03 12:51:05 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-03 12:51:05 | INFO | src.model_builder:model_builder:21 | Model Building Started...
+2026-12-03 12:52:43 | INFO | src.model_predictor:model_predictor:19 | Model Prediction Started....
+2026-12-03 13:28:51 | INFO | src.data_ingestion:data_ingestion:22 | Data Ingestion Started.......
+2026-12-03 13:28:52 | INFO | src.data_ingestion:data_ingestion:24 | Data Ingestion Completed with (50000, 30)
+2026-12-03 13:28:52 | INFO | src.data_ingestion:data_ingestion:25 | Data Columns :Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-03 13:28:52 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-03 13:28:53 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-03 13:28:53 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-03 13:28:53 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-03 13:28:54 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-03 13:28:54 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-03 13:28:54 | INFO | src.model_builder:model_builder:21 | Model Building Started...
+2026-12-03 13:29:59 | INFO | src.model_predictor:model_predictor:19 | Model Prediction Started....
+2026-12-03 13:30:00 | INFO | src.model_evaluator:model_evaluator:18 | Model Evaluation Started....
+2026-12-03 13:30:00 | ERROR | src.model_evaluator:model_evaluator:31 | An error occured during Model Evaluation : name 'classification_score' is not defined
+Traceback (most recent call last):
+
+  File "C:\MLOPs_PredictiveMaintainance\mlops\main.py", line 30, in <module>
+    main()
+    └ <function main at 0x0000026A3210A340>
+
+  File "C:\MLOPs_PredictiveMaintainance\mlops\main.py", line 25, in main
+    accuracy,precision,recall,f1,report,metrix = model_evaluator(y_test,y_pred)
+                                                 │               │      └ array([0, 0, 0, ..., 0, 0, 0], shape=(15000,))
+                                                 │               └ 26247    0
+                                                 │                 35067    0
+                                                 │                 34590    0
+                                                 │                 16668    0
+                                                 │                 12196    0
+                                                 │                         ..
+                                                 │                 14876    0
+                                                 │                 42772    0
+                                                 │                 37248    0
+                                                 │                 6246     0
+                                                 │                 11103    0
+                                                 │                 Name...
+                                                 └ <function model_evaluator at 0x0000026A4B20C360>
+
+> File "C:\MLOPs_PredictiveMaintainance\mlops\src\model_evaluator.py", line 24, in model_evaluator
+    report = classification_score(y_test,y_pred)
+                                  │      └ array([0, 0, 0, ..., 0, 0, 0], shape=(15000,))
+                                  └ 26247    0
+                                    35067    0
+                                    34590    0
+                                    16668    0
+                                    12196    0
+                                            ..
+                                    14876    0
+                                    42772    0
+                                    37248    0
+                                    6246     0
+                                    11103    0
+                                    Name...
+
+NameError: name 'classification_score' is not defined
+2026-12-03 13:30:00 | ERROR | __main__:main:28 | An error occured in MLOps pipeline : cannot unpack non-iterable NoneType object
+Traceback (most recent call last):
+
+  File "C:\MLOPs_PredictiveMaintainance\mlops\main.py", line 30, in <module>
+    main()
+    └ <function main at 0x0000026A3210A340>
+
+> File "C:\MLOPs_PredictiveMaintainance\mlops\main.py", line 25, in main
+    accuracy,precision,recall,f1,report,metrix = model_evaluator(y_test,y_pred)
+                                                 │               │      └ array([0, 0, 0, ..., 0, 0, 0], shape=(15000,))
+                                                 │               └ 26247    0
+                                                 │                 35067    0
+                                                 │                 34590    0
+                                                 │                 16668    0
+                                                 │                 12196    0
+                                                 │                         ..
+                                                 │                 14876    0
+                                                 │                 42772    0
+                                                 │                 37248    0
+                                                 │                 6246     0
+                                                 │                 11103    0
+                                                 │                 Name...
+                                                 └ <function model_evaluator at 0x0000026A4B20C360>
+
+TypeError: cannot unpack non-iterable NoneType object
+2026-12-03 13:32:15 | INFO | src.data_ingestion:data_ingestion:22 | Data Ingestion Started.......
+2026-12-03 13:32:16 | INFO | src.data_ingestion:data_ingestion:24 | Data Ingestion Completed with (50000, 30)
+2026-12-03 13:32:16 | INFO | src.data_ingestion:data_ingestion:25 | Data Columns :Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-03 13:32:16 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-03 13:32:16 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-03 13:32:16 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-03 13:32:16 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-03 13:32:17 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-03 13:32:17 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-03 13:32:17 | INFO | src.model_builder:model_builder:21 | Model Building Started...
+2026-12-03 13:33:23 | INFO | src.model_predictor:model_predictor:19 | Model Prediction Started....
+2026-12-03 13:33:24 | INFO | src.model_evaluator:model_evaluator:18 | Model Evaluation Started....
+2026-12-03 13:33:24 | ERROR | src.model_evaluator:model_evaluator:31 | An error occured during Model Evaluation : unhashable type: 'numpy.ndarray'
+Traceback (most recent call last):
+
+  File "C:\MLOPs_PredictiveMaintainance\mlops\main.py", line 30, in <module>
+    main()
+    └ <function main at 0x0000018B100BA340>
+
+  File "C:\MLOPs_PredictiveMaintainance\mlops\main.py", line 25, in main
+    accuracy,precision,recall,f1,report,metrix = model_evaluator(y_test,y_pred)
+                                                 │               │      └ array([0, 0, 0, ..., 0, 0, 0], shape=(15000,))
+                                                 │               └ 26247    0
+                                                 │                 35067    0
+                                                 │                 34590    0
+                                                 │                 16668    0
+                                                 │                 12196    0
+                                                 │                         ..
+                                                 │                 14876    0
+                                                 │                 42772    0
+                                                 │                 37248    0
+                                                 │                 6246     0
+                                                 │                 11103    0
+                                                 │                 Name...
+                                                 └ <function model_evaluator at 0x0000018B2914C4A0>
+
+> File "C:\MLOPs_PredictiveMaintainance\mlops\src\model_evaluator.py", line 27, in model_evaluator
+    return {accuracy,precision,recall,f1,report,metrix}
+            │        │         │      │  │      └ array([[14019,    87],
+            │        │         │      │  │               [  113,   781]])
+            │        │         │      │  └ '              precision    recall  f1-score   support\n\n           0       0.99      0.99      0.99     14106\n           1...
+            │        │         │      └ 0.8864926220204313
+            │        │         └ 0.8736017897091722
+            │        └ 0.8997695852534562
+            └ 0.9866666666666667
+
+TypeError: unhashable type: 'numpy.ndarray'
+2026-12-03 13:33:24 | ERROR | __main__:main:28 | An error occured in MLOps pipeline : cannot unpack non-iterable NoneType object
+Traceback (most recent call last):
+
+  File "C:\MLOPs_PredictiveMaintainance\mlops\main.py", line 30, in <module>
+    main()
+    └ <function main at 0x0000018B100BA340>
+
+> File "C:\MLOPs_PredictiveMaintainance\mlops\main.py", line 25, in main
+    accuracy,precision,recall,f1,report,metrix = model_evaluator(y_test,y_pred)
+                                                 │               │      └ array([0, 0, 0, ..., 0, 0, 0], shape=(15000,))
+                                                 │               └ 26247    0
+                                                 │                 35067    0
+                                                 │                 34590    0
+                                                 │                 16668    0
+                                                 │                 12196    0
+                                                 │                         ..
+                                                 │                 14876    0
+                                                 │                 42772    0
+                                                 │                 37248    0
+                                                 │                 6246     0
+                                                 │                 11103    0
+                                                 │                 Name...
+                                                 └ <function model_evaluator at 0x0000018B2914C4A0>
+
+TypeError: cannot unpack non-iterable NoneType object
+2026-12-03 13:34:35 | INFO | src.data_ingestion:data_ingestion:22 | Data Ingestion Started.......
+2026-12-03 13:34:37 | INFO | src.data_ingestion:data_ingestion:24 | Data Ingestion Completed with (50000, 30)
+2026-12-03 13:34:37 | INFO | src.data_ingestion:data_ingestion:25 | Data Columns :Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-03 13:34:37 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-03 13:34:38 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-03 13:34:38 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-03 13:34:38 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-03 13:34:38 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-03 13:34:38 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-03 13:34:38 | INFO | src.model_builder:model_builder:21 | Model Building Started...
+2026-12-03 13:35:47 | INFO | src.model_predictor:model_predictor:19 | Model Prediction Started....
+2026-12-03 13:35:47 | INFO | src.model_evaluator:model_evaluator:18 | Model Evaluation Started....
