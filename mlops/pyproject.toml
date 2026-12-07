@@ -30,6 +30,9 @@ dependencies = [
     "streamlit>=1.40.1",
     "gradio>=4.44.1",
     "pydentic>=0.0.1.dev3",
+    "pydantic>=2.10.6",
+    "joblib>=1.4.2",
+    "requests>=2.32.4",
 ]
 
 [project.optional-dependencies]
